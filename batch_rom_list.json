@@ -19,8 +19,8 @@
   ],
   "Xiaomi Pad 6S Pro": [
     {
-      "rom": "OS3.0.303.0.WNXCNXM",
-      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.303.0.WNXCNXM/sheng-ota_full-OS3.0.303.0.WNXCNXM-user-16.0-a1bf0154a8.zip"
+      "rom": "OS3.0.306.0.WNXCNXM",
+      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.306.0.WNXCNXM/sheng-ota_full-OS3.0.306.0.WNXCNXM-user-16.0-997f7fa308.zip"
     },
     {
       "rom": "OS3.0.7.0.WNXCNXM",
@@ -37,8 +37,8 @@
   ],
   "Xiaomi Pad 6 Max": [
     {
-      "rom": "OS3.0.5.0.VMHCNXM",
-      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.5.0.VMHCNXM/yudi-ota_full-OS3.0.5.0.VMHCNXM-user-15.0-af8d2c5384.zip"
+      "rom": "OS3.0.6.0.VMHCNXM",
+      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.6.0.VMHCNXM/yudi-ota_full-OS3.0.6.0.VMHCNXM-user-15.0-7b73783799.zip"
     },
     {
       "rom": "OS3.0.4.0.VMHCNXM",
@@ -51,8 +51,8 @@
   ],
   "Xiaomi Pad 7": [
     {
-      "rom": "OS3.0.302.0.WOZCNXM",
-      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.302.0.WOZCNXM/uke-ota_full-OS3.0.302.0.WOZCNXM-user-16.0-d8973af359.zip"
+      "rom": "OS3.0.306.0.WOZCNXM",
+      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.306.0.WOZCNXM/uke-ota_full-OS3.0.306.0.WOZCNXM-user-16.0-5fa13d1060.zip"
     },
     {
       "rom": "OS3.0.8.0.WOZCNXM",
@@ -65,8 +65,8 @@
   ],
   "Xiaomi Pad 7 Pro": [
     {
-      "rom": "OS3.0.302.0.WOYCNXM",
-      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.302.0.WOYCNXM/muyu-ota_full-OS3.0.302.0.WOYCNXM-user-16.0-a315e1d427.zip"
+      "rom": "OS3.0.307.0.WOYCNXM",
+      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.307.0.WOYCNXM/muyu-ota_full-OS3.0.307.0.WOYCNXM-user-16.0-2154ce3df2.zip"
     },
     {
       "rom": "OS3.0.11.0.WOYCNXM",
@@ -79,8 +79,8 @@
   ],
   "Xiaomi Pad 8 Pro": [
     {
-      "rom": "OS3.0.307.0.WPYCNXM",
-      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.307.0.WPYCNXM/piano-ota_full-OS3.0.307.0.WPYCNXM-user-16.0-8b22c582a6.zip"
+      "rom": "OS3.0.309.0.WPYCNXM",
+      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.309.0.WPYCNXM/piano-ota_full-OS3.0.309.0.WPYCNXM-user-16.0-6672ba521d.zip"
     },
     {
       "rom": "OS3.0.305.0.WPYCNXM",
@@ -89,8 +89,8 @@
   ],
   "Xiaomi Pad 6": [
     {
-      "rom": "OS2.0.19.0.UMZCNXM",
-      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS2.0.19.0.UMZCNXM/pipa-ota_full-OS2.0.19.0.UMZCNXM-user-14.0-e1ea6f0555.zip"
+      "rom": "OS2.0.20.0.UMZCNXM",
+      "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS2.0.20.0.UMZCNXM/pipa-ota_full-OS2.0.20.0.UMZCNXM-user-14.0-cc45265ce4.zip"
     }
   ],
   "Xiaomi Pad 5 Pro 12.4": [
